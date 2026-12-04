@@ -1,3 +1,3 @@
-module github.com/jamesmcroft/traefik-plugin-rewrite-response-headers
+module github.com/bdk38/traefik-rewrite-response-headers
 
-go 1.17
+go 1.26

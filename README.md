@@ -13,8 +13,8 @@ pilot:
 experimental:
   plugins:
     rewriteResponseHeaders:
-      moduleName: github.com/jamesmcroft/traefik-plugin-rewrite-response-headers
-      version: "v1.0.0"
+      moduleName: github.com/bdk38/traefik-rewrite-response-headers
+      version: "v1.1.3"
 ```
 
 ### Dynamic
